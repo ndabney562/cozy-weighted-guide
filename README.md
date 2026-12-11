@@ -6,15 +6,13 @@
   <img alt="Cozy Weighted Guide" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/cozy-weighted-guide-dark.svg" width="100%">
 </picture>
 
-<h1>Cozy Weighted Guide</h1>
+<br/>
 
-<p><b>Editorial affiliate gift guide for weighted plush toys with zero inventory and Cloudflare analytics</b></p>
-
-<p><a href="https://ndabney562.github.io/cozy-weighted-guide/"><b>Visit Site</b></a> · <code>HTML · CSS · Cloudflare Analytics · GitHub Pages</code></p>
-
-<p><a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
+<p><a href="https://ndabney562.github.io/cozy-weighted-guide/"><b>Visit Site</b></a> · <code>HTML · CSS · Cloudflare Analytics · GitHub Pages</code> · <a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
 
 </div>
+
+<br/>
 
 <br/>
 
@@ -43,10 +41,12 @@ python3 -m http.server 8080
 
 ## Connected Projects
 
-| Project | Relationship | Links |
-|---|---|---|
-| **DueCheck Privacy** | On-device privacy policy site for DueCheck | [Live](https://ndabney562.github.io/duecheck-privacy/) · [Repository](https://github.com/ndabney562/duecheck-privacy) |
-| **HiveMind AI (HiveTempo)** | HiveMind AI marketing & privacy site | [Live](https://ndabney562.github.io/hivetempo-site/) · [Repository](https://github.com/ndabney562/hivetempo-site) |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top"><b>DueCheck Privacy</b><br/><sub>On-device privacy policy site for DueCheck</sub><br/><a href="https://ndabney562.github.io/duecheck-privacy/"><b>Live</b></a> · <a href="https://github.com/ndabney562/duecheck-privacy">Repository</a></td>
+    <td width="50%" valign="top"><b>HiveMind AI (HiveTempo)</b><br/><sub>HiveMind AI marketing & privacy site</sub><br/><a href="https://ndabney562.github.io/hivetempo-site/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivetempo-site">Repository</a></td>
+  </tr>
+</table>
 
 <br/>
 
