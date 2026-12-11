@@ -14,8 +14,6 @@
 
 <br/>
 
-<br/>
-
 <img src="img/hero-sleep.jpg" width="420" alt="Weighted plush gift guide hero">
 
 ## Overview
@@ -41,12 +39,8 @@ python3 -m http.server 8080
 
 ## Connected Projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top"><b>DueCheck Privacy</b><br/><sub>On-device privacy policy site for DueCheck</sub><br/><a href="https://ndabney562.github.io/duecheck-privacy/"><b>Live</b></a> · <a href="https://github.com/ndabney562/duecheck-privacy">Repository</a></td>
-    <td width="50%" valign="top"><b>HiveMind AI (HiveTempo)</b><br/><sub>HiveMind AI marketing & privacy site</sub><br/><a href="https://ndabney562.github.io/hivetempo-site/"><b>Live</b></a> · <a href="https://github.com/ndabney562/hivetempo-site">Repository</a></td>
-  </tr>
-</table>
+- **DueCheck Privacy** — On-device privacy policy site for DueCheck · [**Live**](https://ndabney562.github.io/duecheck-privacy/) · [Repository](https://github.com/ndabney562/duecheck-privacy)
+- **HiveMind AI (HiveTempo)** — HiveMind AI marketing & privacy site · [**Live**](https://ndabney562.github.io/hivetempo-site/) · [Repository](https://github.com/ndabney562/hivetempo-site)
 
 <br/>
 
