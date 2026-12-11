@@ -1,10 +1,22 @@
-# Heavy Hugs
+<div align="center">
 
-An editorial gift guide comparing the best weighted stuffed animals for kids, teens, and adults across price, weight, and care. **[View the live guide](https://ndabney562.github.io/cozy-weighted-guide/)**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/cozy-weighted-guide-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/cozy-weighted-guide-light.svg">
+  <img alt="Cozy Weighted Guide" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/banners/cozy-weighted-guide-dark.svg" width="100%">
+</picture>
 
-![Static HTML](https://img.shields.io/badge/Stack-Static%20HTML-0D9488?style=flat-square&labelColor=0F172A)
-![Hosting](https://img.shields.io/badge/Hosting-GitHub%20Pages-0D9488?style=flat-square&labelColor=0F172A)
-![Build](https://img.shields.io/badge/Build-Zero%20Dependencies-0D9488?style=flat-square&labelColor=0F172A)
+<h1>Cozy Weighted Guide</h1>
+
+<p><b>Editorial affiliate gift guide for weighted plush toys with zero inventory and Cloudflare analytics</b></p>
+
+<p><a href="https://ndabney562.github.io/cozy-weighted-guide/"><b>Visit Site</b></a> · <code>HTML · CSS · Cloudflare Analytics · GitHub Pages</code></p>
+
+<p><a href="#connected-projects">Connected Projects</a> · <a href="https://github.com/ndabney562">← Noah Dabney</a></p>
+
+</div>
+
+<br/>
 
 <img src="img/hero-sleep.jpg" width="420" alt="Weighted plush gift guide hero">
 
@@ -26,3 +38,26 @@ Open `index.html` directly in any browser or serve the directory locally:
 ```sh
 python3 -m http.server 8080
 ```
+
+<br/>
+
+## Connected Projects
+
+| Project | Relationship | Links |
+|---|---|---|
+| **DueCheck Privacy** | On-device privacy policy site for DueCheck | [Live](https://ndabney562.github.io/duecheck-privacy/) · [Repository](https://github.com/ndabney562/duecheck-privacy) |
+| **HiveMind AI (HiveTempo)** | HiveMind AI marketing & privacy site | [Live](https://ndabney562.github.io/hivetempo-site/) · [Repository](https://github.com/ndabney562/hivetempo-site) |
+
+<br/>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/dividers/rule-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/dividers/rule-light.svg">
+  <img alt="" src="https://raw.githubusercontent.com/ndabney562/ndabney562/main/assets/dividers/rule-dark.svg" width="100%">
+</picture>
+
+<sub>Part of <a href="https://github.com/ndabney562">Noah Dabney (@ndabney562)</a> · Editorial Engineering Studio</sub>
+
+</div>
